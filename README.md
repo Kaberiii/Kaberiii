@@ -11,7 +11,7 @@ I enjoy understanding how people interact with products, breaking down complex p
 - 🛠️ **Building:** Experimenting with projects, product ideas, and dashboards.
 
 ### Beyond the screen
-I'm a K-pop enthusiast and a reader, enjoy exploring creative ideas, and love being involved in communities that bring technology and sustainability together.
+I'm a reader and a k-pop enthusiast, enjoy exploring creative ideas, and love being involved in communities that bring technology and sustainability together.
 
 ### Currently exploring
 - Product Management & Product Analytics
